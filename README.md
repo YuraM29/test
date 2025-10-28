@@ -1,1 +1,3 @@
-#Hellow, world!s
+#Hellow, world!
+
+I study in Netology
